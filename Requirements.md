@@ -9,7 +9,8 @@
 >>* This downloads the package required to run tkinter
 
 >Download the repo to host machine.
->>* `root@ubuntu:~# git clone https://github.com/amirtheparande/amir-micko-acit4421.git`
+>>* `root@ubuntu:~# git clone https://github.com/amirtheparande/amir-micko-tkinter-counter.git`
+>>* `root@ubuntu:~/amir-micko-acit4421# cd amir-micko-tkinter-counter/`
 
 
 
