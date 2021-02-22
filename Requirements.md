@@ -8,7 +8,7 @@
 >>* `root@ubuntu:~# apt install python3-tk`
 >>* This downloads the package required to run tkinter
 
->Download the repo to host machine.
+>Clone the repo to host machine.
 >>* `git clone https://github.com/amirtheparande/amir-micko-tkinter-counter.git`
 >>* `cd amir-micko-tkinter-counter/`
 
