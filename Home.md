@@ -1,1 +1,1 @@
-# Welcome to ACIT4421 Project.
+# Welcome to Simple tkinter counter Project.
