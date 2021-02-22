@@ -8,6 +8,8 @@
 >>* `root@ubuntu:~# apt install python3-tk`
 >>* This downloads the package required to run tkinter
 
+>Download the repo to host machine.
+>>* `root@ubuntu:~# git clone https://github.com/amirtheparande/amir-micko-acit4421.git`
 
 
 
