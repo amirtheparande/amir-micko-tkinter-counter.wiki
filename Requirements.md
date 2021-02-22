@@ -2,3 +2,8 @@
 >> Recommended versions : Python 2.17.8 or later. 
 >> You can download the latest version of python at the following : 
 `https://www.python.org/downloads/`
+>> NOTE: Make sure you have git installed for easier download.
+
+> Once you have python downloaded, Follow these instructions:
+>> `git clone `https://github.com/amirtheparande/amir-micko-acit4421.git` 
+
