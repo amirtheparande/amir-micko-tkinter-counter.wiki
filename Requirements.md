@@ -5,6 +5,10 @@
 >>> NOTE: Make sure you have git installed for easier download.
 
 > Once you have python downloaded, Follow these instructions:
->> `git clone https://github.com/amirtheparande/amir-micko-acit4421.git`
+>> `1. git clone https://github.com/amirtheparande/amir-micko-tkinter-counter.git
+2. cd amir-micko-tkinter-counter.git
+3. 
+`
+
 >> ``
 
