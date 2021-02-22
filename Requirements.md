@@ -14,6 +14,7 @@
 
 >Running the script.
 >>* `python3 fun_counter.py`
+>>* Voilà, you're done. Enjoy.
 
 
 
