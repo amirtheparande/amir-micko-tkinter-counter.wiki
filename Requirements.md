@@ -5,5 +5,5 @@
 >> NOTE: Make sure you have git installed for easier download.
 
 > Once you have python downloaded, Follow these instructions:
->> `git clone `https://github.com/amirtheparande/amir-micko-acit4421.git` 
+>> `git clone https://github.com/amirtheparande/amir-micko-acit4421.git` 
 
