@@ -2,7 +2,7 @@
 * Recommended version : Python 3.8.5
 You can download the latest version of python at the following:
 * `https://www.python.org/downloads/`
->>> NOTE: Make sure you have git installed for easier download.
+> NOTE: Make sure you have git installed for easier download.
 
 > Once you have python downloaded, Follow these instructions (Step1 --- Debian):
 >> `root@ubuntu:~# apt install python3-tk`
