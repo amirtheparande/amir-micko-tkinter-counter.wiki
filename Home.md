@@ -1,1 +1,1 @@
-# Welcome to Simple tkinter counter Project.
+# Welcome to simple tkinter counter Project.
