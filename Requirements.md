@@ -1,8 +1,7 @@
 > This page covers the requirements for running the counter. 
 >>* You require python3 to run this script.
 >>* Recommended version : Python 3.8.5
->>* You can download the latest version of python at the following:
->>* `https://www.python.org/downloads/`
+>>* You can download the latest version of python at the following: `https://www.python.org/downloads/`
 
 
 #Once you have python downloaded, Follow these instructions (Step1 --- Debian):
