@@ -1,7 +1,7 @@
 > You require either python2 or later versions to run this script.
 >> Recommended versions : Python 2.17.8 or later. 
 >> You can download the latest version of python at the following : 
-`https://www.python.org/downloads/`
+>> `https://www.python.org/downloads/`
 >> NOTE: Make sure you have git installed for easier download.
 
 > Once you have python downloaded, Follow these instructions:
