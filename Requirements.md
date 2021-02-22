@@ -1,4 +1,4 @@
-#This page covers the requirements for running the counter. 
+# This page covers the requirements for running the counter. 
 
 You require python3 to run this script.
 >> * Recommended version : Python 3.8.5
