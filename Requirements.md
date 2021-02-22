@@ -6,7 +6,7 @@
 
 >Once you have python downloaded, Follow these instructions (Step1 --- Debian):
 >>* `root@ubuntu:~# apt install python3-tk`
-This downloads the package required to run tkinter
+>>* This downloads the package required to run tkinter
 
 
 
