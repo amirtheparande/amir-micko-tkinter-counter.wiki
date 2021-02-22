@@ -9,8 +9,12 @@
 >>* This downloads the package required to run tkinter
 
 >Download the repo to host machine.
->>* `root@ubuntu:~# git clone https://github.com/amirtheparande/amir-micko-tkinter-counter.git`
->>* `root@ubuntu:~/amir-micko-tkinter-counter# cd amir-micko-tkinter-counter/`
+>>* `git clone https://github.com/amirtheparande/amir-micko-tkinter-counter.git`
+>>* `cd amir-micko-tkinter-counter/`
+
+>Running the script.
+>>* `python3 fun_counter.py`
+
 
 
 
