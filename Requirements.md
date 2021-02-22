@@ -10,7 +10,7 @@
 
 >Download the repo to host machine.
 >>* `root@ubuntu:~# git clone https://github.com/amirtheparande/amir-micko-tkinter-counter.git`
->>* `root@ubuntu:~/amir-micko-acit4421# cd amir-micko-tkinter-counter/`
+>>* `root@ubuntu:~/amir-micko-tkinter-counter# cd amir-micko-tkinter-counter/`
 
 
 
