@@ -5,8 +5,8 @@ You can download the latest version of python at the following:
 > NOTE: Make sure you have git installed for easier download.
 
 > Once you have python downloaded, Follow these instructions (Step1 --- Debian):
->> `root@ubuntu:~# apt install python3-tk`
->>> This downloads the package required to run tkinter
+* `root@ubuntu:~# apt install python3-tk`
+>> This downloads the package required to run tkinter
 
 
 
