@@ -6,7 +6,7 @@
 ### Downloading Git
 * Version of Git is required for cloning the repository 
   * This is because the `git clone` is not a built-in command in Windows
-* Recommended version: 2.30.1 (latest)
+* Recommended version: 2.30.1 
 * You can download the latest version of Git at the following: `https://git-scm.com/downloads`
 
 
