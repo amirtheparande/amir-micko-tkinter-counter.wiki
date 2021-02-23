@@ -5,4 +5,4 @@ This project is about a simple counter shown on the Tkinter window. When the scr
 
 ### Requirements
 * Running version of Python3
-* Running version of Git (_on Windows OS_)
+* Running version of Git (_if cloning_)
