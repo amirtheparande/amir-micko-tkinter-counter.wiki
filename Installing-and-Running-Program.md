@@ -10,7 +10,7 @@
 #### Installing the Python3-tk Package (on Debian/Ubuntu Based Machine):
 * Use: `apt install python3-tk`
 * This downloads the package required to run tkinter
-* Searching for commands will be required if machine is using a different package management
+* Searching for installation command will be required if machine is using a different package management
 
 #### Run the script
 * use: `python3 fun_counter.py`
