@@ -7,7 +7,7 @@
 
 > 🔴 Note: If you are not working on **Windows OS**, it will be necessary to install the **python3-tk package**
 
-#### Installing the Python3-tk Package (Debian/Ubuntu Based Machine):
+#### Installing the Python3-tk Package (on Debian/Ubuntu Based Machine):
 * Use: `apt install python3-tk`
 * This downloads the package required to run tkinter
 * Searching for commands will be required if machine is using a different package management
